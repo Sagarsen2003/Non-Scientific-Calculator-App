@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Frosted charcoal-espresso card gradient matching Non-Scientific-Calculator-App -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A332E" />
+      <stop offset="100%" stop-color="#191614" />
+    </linearGradient>
+
+    <!-- Warm glass highlight sheen across upper card -->
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="45%" stop-color="#FF9100" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22" />
+    </linearGradient>
+
+    <!-- Signature orange accent matching .eqalBtn and button:hover (#FF9100) -->
+    <linearGradient id="orangeBtn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA226" />
+      <stop offset="100%" stop-color="#EB7A00" />
+    </linearGradient>
+
+    <!-- Soft drop shadow for keypad tiles -->
+    <filter id="tileShadow" x="-15%" y="-15%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Outer rounded app badge with signature orange border -->
+  <rect x="5" y="5" width="118" height="118" rx="28" fill="url(#cardBg)" stroke="#FF9100" stroke-width="5" />
+  <rect x="9" y="9" width="110" height="110" rx="24" fill="url(#glassSheen)" />
+
+  <!-- Frosted display screen (#inputBox) -->
+  <rect x="21" y="19" width="86" height="27" rx="9" fill="#12100E" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.6" />
+  <!-- Crisp geometric '0' readout matching placeholder="0" -->
+  <rect x="85" y="25.5" width="11" height="14" rx="5.5" fill="none" stroke="#FFFFFF" stroke-width="3" />
+
+  <!-- 2x2 Rounded Keypad Grid -->
+  <g filter="url(#tileShadow)">
+    <!-- Top-left: Plus (+) -->
+    <rect x="21" y="54" width="39" height="25" rx="11" fill="#151311" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4" />
+    <line x1="40.5" y1="61" x2="40.5" y2="72" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+    <line x1="35" y1="66.5" x2="46" y2="66.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Top-right: Minus (-) -->
+    <rect x="68" y="54" width="39" height="25" rx="11" fill="#151311" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4" />
+    <line x1="82" y1="66.5" x2="93" y2="66.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Bottom-left: Multiply (x) -->
+    <rect x="21" y="85" width="39" height="25" rx="11" fill="#151311" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4" />
+    <line x1="36" y1="93" x2="45" y2="102" stroke="#FFFFFF" stroke-width="3.1" stroke-linecap="round" />
+    <line x1="45" y1="93" x2="36" y2="102" stroke="#FFFFFF" stroke-width="3.1" stroke-linecap="round" />
+
+    <!-- Bottom-right: Signature Orange Equals (=) -->
+    <rect x="68" y="85" width="39" height="25" rx="11" fill="url(#orangeBtn)" stroke="#FFB85C" stroke-opacity="0.45" stroke-width="1.2" />
+    <line x1="82" y1="94.5" x2="93" y2="94.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+    <line x1="82" y1="100.5" x2="93" y2="100.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./logo.png" alt="Non-Scientific Calculator App Logo" width="88" />
+
 # 🧮 Non-Scientific Calculator App
 
 **Glassmorphic Browser Calculator for Everyday Arithmetic with Instant Expression Evaluation, Backspace Editing, and Syntax Error Handling**
 
 Built with vanilla **HTML5**, **CSS3**, and **JavaScript** — featuring a frosted-glass (`backdrop-filter: blur(10px)`) keypad over a mountain landscape backdrop, real-time expression display, chained calculations, and graceful `Error` recovery without page reloads.
 
+### [Live Demo — Open Calculator App](https://sagarsen2003.github.io/Non-Scientific-Calculator-App/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-Calculator_App-FF9100?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Non-Scientific-Calculator-App/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -18,8 +23,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Calculator Walkthrough
+### Live Working Site & Interactive Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Non-Scientific-Calculator-App/  
 > Live browser capture showing expression entry (`78+23`), removing the trailing digit with **DEL** and correcting it (`78+22`), evaluating with **=** (`100`), chaining division (`/4=` → `25`) and decimal multiplication (`*1.5=` → `37.5`), clearing via **AC**, catching an invalid expression (`5++=` → `Error`), and resetting back to `0`.
 
 <div align="center">
@@ -125,6 +131,9 @@ flowchart TD
 
 ```text
 Non-Scientific-Calculator-App/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                 # GitHub Pages static deployment workflow
 ├── .vscode/
 │   └── settings.json                  # Live Server port configuration (5501)
 ├── docs/
@@ -136,7 +145,11 @@ Non-Scientific-Calculator-App/
 │       ├── 03-evaluated-result.png    # Evaluated result (36) in #inputBox
 │       ├── 04-error-handling.png      # Error state displayed for malformed syntax (5++=)
 │       └── 05-mobile-responsive.png   # Mobile viewport capture (390×844)
-├── index.html                         # Read-only #inputBox display and 5×4 button grid markup
+├── favicon.svg                        # Scalable vector browser tab icon logo
+├── favicon.ico                        # Multi-resolution ICO favicon (16x16, 32x32, 48x48)
+├── favicon-32x32.png                  # 32x32 PNG browser tab icon
+├── logo.png                           # 256x256 app icon & Apple touch icon
+├── index.html                         # Favicon links, read-only #inputBox & 5×4 button grid
 ├── style.css                          # Glassmorphism styling, mountain backdrop & hover states
 ├── script.js                          # Button click listeners, DEL/AC logic & eval() error handling
 ├── mountain.jpg                       # Full-viewport mountain & hot-air balloon background image
@@ -148,6 +161,10 @@ Non-Scientific-Calculator-App/
 ---
 
 ## Getting Started
+
+### Launch Online
+
+- **Live App:** [sagarsen2003.github.io/Non-Scientific-Calculator-App](https://sagarsen2003.github.io/Non-Scientific-Calculator-App/) (deployed automatically from `main` via [deploy.yml](./.github/workflows/deploy.yml))
 
 ### Prerequisites
 
